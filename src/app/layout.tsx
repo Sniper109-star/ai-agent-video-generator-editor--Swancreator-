@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Next.js Template",
-  description: "A minimal Next.js starter template",
+  title: "AI Video Studio",
+  description: "Professional AI-powered video editor with cinematic generation, face and body editing",
 };
 
 export default function RootLayout({
